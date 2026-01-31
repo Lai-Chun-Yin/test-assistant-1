@@ -1,0 +1,19 @@
+{
+  "name": "google-search-script",
+  "version": "1.0.0",
+  "description": "Google Custom Search API script to fetch search results",
+  "main": "googleSearch.js",
+  "scripts": {
+    "start": "node googleSearch.js"
+  },
+  "keywords": [
+    "google",
+    "search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  }
+}

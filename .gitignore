@@ -12,6 +12,9 @@ yarn-error.log
 .env.test.local
 .env.production.local
 
+# Credentials
+credentials.json
+
 # Build and output
 dist/
 build/
